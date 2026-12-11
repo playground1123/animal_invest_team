@@ -1,0 +1,21 @@
+# 개인 정보 / 키
+.env
+.env.*
+.claude/settings.local.json
+
+# 파이썬
+.venv/
+__pycache__/
+*.pyc
+
+# 분석 결과 (개인 기록이므로 업로드하지 않음)
+reports/*
+!reports/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 회의실 화면 (office)
+office/node_modules/
+# office/dist 는 받는 사람이 빌드 없이 바로 쓰도록 저장소에 포함합니다

@@ -1,0 +1,36 @@
+{
+  "hooks": {
+    "SubagentStart": [
+      {
+        "matcher": "chart-bear|rumor-rabbit|news-hedgehog|finance-owl|bull-ox|bear-panda|judge-penguin|trader-squirrel|risk-tiger|safe-turtle|neutral-cat|boss-fox",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": [
+              "${CLAUDE_PROJECT_DIR}/office/hook.js"
+            ],
+            "async": true,
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "matcher": "chart-bear|rumor-rabbit|news-hedgehog|finance-owl|bull-ox|bear-panda|judge-penguin|trader-squirrel|risk-tiger|safe-turtle|neutral-cat|boss-fox",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": [
+              "${CLAUDE_PROJECT_DIR}/office/hook.js"
+            ],
+            "async": true,
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

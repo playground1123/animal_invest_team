@@ -1,0 +1,13 @@
+# 🐾 동물 투자팀 — Codex(ChatGPT 구독) 프로젝트 설정
+# Codex는 "신뢰한 프로젝트"에서만 이 파일을 읽습니다. 처음 실행할 때 이 폴더를 신뢰(trust)하세요.
+
+# 주식 뉴스는 최신성이 중요해서 실시간 웹 검색 사용 (기본값은 cached)
+web_search = "live"
+
+# 시세 수집 스크립트(yfinance)가 인터넷에 접속할 수 있도록 허용
+[sandbox_workspace_write]
+network_access = true
+
+# 분석가 4마리를 동시에 돌릴 수 있게
+[agents]
+max_concurrent_threads_per_session = 4

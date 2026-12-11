@@ -1,0 +1,26 @@
+{
+  "name": "animal-invest-office",
+  "private": true,
+  "version": "1.0.0",
+  "description": "동물 투자팀 회의실 — reports 폴더의 /stock 결과를 픽셀 동물들이 말풍선으로 보여주는 화면",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.js --open",
+    "office": "node server.js --open",
+    "demo": "node server.js --open --demo",
+    "build": "vite build",
+    "dev": "vite"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-markdown": "^9.0.1",
+    "remark-gfm": "^4.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11"
+  }
+}

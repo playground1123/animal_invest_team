@@ -1,0 +1,51 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python scripts/fetch_data.py:*)",
+      "Bash(python3 scripts/fetch_data.py:*)",
+      "Bash(.venv/Scripts/python.exe scripts/fetch_data.py:*)",
+      "Bash(PYTHONIOENCODING=utf-8 .venv/Scripts/python.exe scripts/fetch_data.py:*)",
+      "Bash(.venv/bin/python scripts/fetch_data.py:*)",
+      "Bash(PYTHONIOENCODING=utf-8 .venv/bin/python scripts/fetch_data.py:*)",
+      "WebSearch",
+      "WebFetch",
+      "Read(./reports/**)",
+      "Write(./reports/**)",
+      "Edit(./reports/**)"
+    ]
+  },
+  "hooks": {
+    "SubagentStart": [
+      {
+        "matcher": "chart-bear|rumor-rabbit|news-hedgehog|finance-owl|bull-ox|bear-panda|judge-penguin|trader-squirrel|risk-tiger|safe-turtle|neutral-cat|boss-fox",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": [
+              "${CLAUDE_PROJECT_DIR}/office/hook.js"
+            ],
+            "async": true,
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "matcher": "chart-bear|rumor-rabbit|news-hedgehog|finance-owl|bull-ox|bear-panda|judge-penguin|trader-squirrel|risk-tiger|safe-turtle|neutral-cat|boss-fox",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": [
+              "${CLAUDE_PROJECT_DIR}/office/hook.js"
+            ],
+            "async": true,
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}
