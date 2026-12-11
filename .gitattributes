@@ -1,0 +1,12 @@
+# 줄바꿈 규칙 고정 (Windows/Mac 어디서 받아도 같은 결과)
+* text=auto eol=lf
+
+# Windows 실행 파일은 CRLF
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# 이미지 등 바이너리
+*.png binary
+*.jpg binary
+*.gif binary
+*.ico binary

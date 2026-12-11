@@ -1,5 +1,7 @@
 # 🐾 동물 투자팀 (animal-invest-team): 설치 및 사용 가이드
 
+![동물 투자팀: Claude 구독으로 만든 AI 주식 동물 투자팀, 12마리 캐릭터](./docs/images/p1-01-thumbnail.png)
+
 TradingAgents의 역할 분담과 토론 구조를 **Claude Code 서브에이전트**로 옮긴 프로젝트입니다.
 **API 키 없이 Claude 구독(Pro/Max)** 으로 돌아갑니다. **ChatGPT 유료 구독자는 Codex CLI로** 같은 팀을 쓸 수 있습니다 ([아래 안내](#-chatgpt-구독자-codex-cli)).
 
@@ -174,6 +176,12 @@ stock 스킬로 삼성전자 --quick
 
 `/stock` 결과를 **픽셀 동물들이 말풍선으로 토론하는 화면**으로 볼 수 있습니다.
 AI를 호출하지 않아서 사용량이 들지 않고, 내 PC에서만 열립니다.
+
+![동물 회의실: 강세소와 약세판다가 대회의실에서 토론하는 장면](./docs/images/p2-05-office-debate.png)
+
+![동물 회의실: 대장여우가 최종 결정을 발표하는 장면](./docs/images/p2-06-office-final.png)
+
+> 위 화면은 가상 종목(도토리전자)으로 만든 데모 예시이며, 실제 종목 분석 결과가 아닙니다.
 
 1. `start-office.bat`(Windows) 또는 `start-office.command`(Mac) 더블클릭 → 브라우저가 열림
 2. 다른 창에서 Claude Code로 `/stock 엔비디아 --quick` 실행
